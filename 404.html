@@ -4,6 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>UzoFlow</title>
+    <script>
+      (function (l) {
+        var base = l.pathname.indexOf('/flow-ab-demo/pr1/') === 0 ? '/flow-ab-demo/pr1/' : '/flow-ab-demo/';
+        if (l.pathname.indexOf(base) === 0 && l.pathname.length > base.length) {
+          l.replace(base + '?/' + l.pathname.slice(base.length) + (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') + l.hash);
+        }
+      })(window.location);
+    </script>
+
     <link rel="icon" type="image/png" href="/flow-ab-demo/leapuzo-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,19 +25,11 @@
       rel="stylesheet"
     />
     <script>
-      (function (l) {
-        var base = l.pathname.indexOf('/flow-ab-demo/pr1/') === 0 ? '/flow-ab-demo/pr1/' : '/flow-ab-demo/';
-        if (l.pathname.indexOf(base) === 0 && l.pathname.length > base.length) {
-          l.replace(base + '?/' + l.pathname.slice(base.length) + (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') + l.hash);
-        }
-      })(window.location);
-    </script>
-    <script>
       if (localStorage.getItem('uzoflow-theme') !== 'dark') {
         document.documentElement.classList.add('light');
       }
     </script>
-    <script type="module" crossorigin src="/flow-ab-demo/assets/index-DZuptxPb.js"></script>
+    <script type="module" crossorigin src="/flow-ab-demo/assets/index-CpUr-a2x.js"></script>
     <link rel="stylesheet" crossorigin href="/flow-ab-demo/assets/index-F1bl330P.css">
   </head>
   <body>
