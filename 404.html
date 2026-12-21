@@ -8,12 +8,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
       rel="stylesheet"
     />
     <script>
       (function (l) {
-        var base = '/flow-ab-demo/pr1/';
+        var base = l.pathname.indexOf('/flow-ab-demo/pr1/') === 0 ? '/flow-ab-demo/pr1/' : '/flow-ab-demo/';
         if (l.pathname.indexOf(base) === 0 && l.pathname.length > base.length) {
           l.replace(base + '?/' + l.pathname.slice(base.length) + (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') + l.hash);
         }
@@ -24,8 +28,8 @@
         document.documentElement.classList.add('light');
       }
     </script>
-    <script type="module" crossorigin src="/flow-ab-demo/assets/index-gYXuplaR.js"></script>
-    <link rel="stylesheet" crossorigin href="/flow-ab-demo/assets/index-xQ1jd1zF.css">
+    <script type="module" crossorigin src="/flow-ab-demo/assets/index-CFteMFdr.js"></script>
+    <link rel="stylesheet" crossorigin href="/flow-ab-demo/assets/index-CiGXRSUq.css">
   </head>
   <body>
     <div id="root"></div>
