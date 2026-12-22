@@ -1,0 +1,1 @@
+function e(e){if(!e)return`#`;let t=String(e).trim();return/^(https?:\/\/|\/)/i.test(t)?t:`https://${t}`}export{e as t};
