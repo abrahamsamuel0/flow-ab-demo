@@ -1,1 +1,0 @@
-import{g as e}from"./index-CLft2gy9.js";var t={submitChangeRequest(t){return e(`/api/profile-requests`,{method:`POST`,body:t})},getMyRequests(){return e(`/api/profile-requests/my`,{method:`GET`})},getPendingRequests(){return e(`/api/profile-requests/pending`,{method:`GET`})},reviewRequest(t,n){return e(`/api/profile-requests/${t}/review`,{method:`POST`,body:n})}};export{t};
