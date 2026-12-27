@@ -1,0 +1,4 @@
+# Internal app. The page carries "noindex", which keeps it out of search results.
+# Crawling stays allowed so that engines can read that, and shared links can show their preview.
+User-agent: *
+Allow: /
