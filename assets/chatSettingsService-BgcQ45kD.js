@@ -1,1 +1,0 @@
-import{y as e}from"./ThemeToggleButton-B3002-3J.js";var t={get:()=>e(`/api/settings/chat`),update:t=>e(`/api/settings/chat`,{method:`PUT`,body:{gifEnabled:t}})};export{t};
